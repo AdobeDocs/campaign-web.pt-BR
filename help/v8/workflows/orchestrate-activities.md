@@ -11,9 +11,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '1791'
+source-wordcount: '1827'
 ht-degree: 9%
 ---
 # Orquestrar atividades {#orchestrate}
@@ -74,6 +74,10 @@ Você pode:
 * **Mover** uma atividade e todos os seus nós filhos para outra transição. Consulte [esta seção](#move).
 * Acesse as **Opções de execução** da atividade.
 * Acesse os **Logs e tarefas** da atividade.
+
+>[!NOTE]
+>
+>Uma atividade desativada não produz dados, portanto, você não pode iniciar o fluxo de trabalho se uma atividade ativada precisar desses dados, mesmo com outras atividades intermediárias. Para interromper o workflow em uma atividade, pause a atividade.
 
 Várias atividades de **Direcionamento**, como **Combinar** ou **Desduplicação**, permitem processar a população restante e incluí-la em uma transição de saída adicional. Por exemplo, se você estiver usando uma atividade **Split**, o complemento consiste na população que não corresponde a nenhum dos subconjuntos definidos anteriormente. Para usar este recurso, ative a opção **Gerar complemento**.
 
