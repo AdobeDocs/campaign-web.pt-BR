@@ -11,9 +11,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '567'
+source-wordcount: '583'
 ht-degree: 5%
 ---
 # Iniciar e monitorar fluxos de trabalho {#start-monitor}
@@ -23,6 +23,8 @@ Depois de criar o fluxo de trabalho e projetar as tarefas a serem executadas na 
 ## Iniciar o fluxo de trabalho {#start}
 
 Para iniciar o fluxo de trabalho, navegue até o menu **[!UICONTROL Fluxos de trabalho]** ou para a campanha associada e clique no botão **[!UICONTROL Iniciar]**, no canto superior direito da tela.
+
+O fluxo de trabalho não pode ser iniciado se uma atividade ativada precisar de dados de uma atividade desativada. [Saiba mais](orchestrate-activities.md#manage)
 
 Quando o fluxo de trabalho estiver em execução, cada atividade na tela será executada sequencialmente até que o final do fluxo de trabalho seja atingido.
 
