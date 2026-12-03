@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '389'
-ht-degree: 21%
+ht-degree: 42%
 ---
 # Introdução a relatórios globais {#global-report-gs}
 
@@ -68,25 +68,25 @@ Para acessar e gerenciar os relatórios globais, siga estas etapas:
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_deliveries_overview"
->title="Visão geral do delivery LINE"
+>title="Visão geral das entregas LINE"
 >abstract="Exibir mensagens a serem entregues, mensagens entregues e erros de entrega do LINE."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_targeted_audience"
 >title="Público alvo do LINE"
->abstract="Visualize o público-alvo direcionado pela entrega LINE e os resultados da entrega resultantes."
+>abstract="Veja o público-alvo das entregas LINE e os resultados obtidos."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_delivery_stats"
->title="Estatísticas de entrega LINE"
->abstract="Visualize os principais resultados do delivery para mensagens LINE, incluindo mensagens a serem entregues, mensagens entregues e erros de delivery."
+>title="Estatísticas das entregas LINE"
+>abstract="Visualize os principais resultados das entregas das mensagens LINE, incluindo mensagens a serem entregues, mensagens entregues e erros de entrega."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_exclusions"
 >title="Causas de exclusão do LINE"
->abstract="Visualizar por que os perfis direcionados foram excluídos da entrega LINE, como elegibilidade, validação ou regras de configuração."
+>abstract="Visualizar por que os perfis direcionados foram excluídos das entregas LINE, como elegibilidade, validação ou regras de configuração."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_throughput_line"
->title="Taxa de transferência de entrega LINE"
+>title="Taxa de transferência de entregas LINE"
 >abstract="Visualize a taxa de envio de mensagens LINE ao longo do tempo."
