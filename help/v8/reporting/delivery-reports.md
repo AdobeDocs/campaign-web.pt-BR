@@ -19,7 +19,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '380'
-ht-degree: 19%
+ht-degree: 21%
 ---
 # Introdução a relatórios de entrega {#reports}
 
@@ -57,7 +57,7 @@ Para exibir e gerenciar relatórios, siga estas etapas:
 
    ![Menu de seleção de relatório no painel esquerdo](assets/manage_delivery_report_3.png){zoomable="yes"}
 
-1. Se a entrega for recorrente, selecione uma entrega específica a ser incluída no relatório clicando em **[!UICONTROL Selecionar entregas]**.
+1. Se a sua entrega for recorrente, selecione uma entrega específica para relatar clicando em **[!UICONTROL Entregas do Select]**.
 
    Você também pode aplicar um período de tempo ao seu relatório selecionando a **[!UICONTROL Data de contato]**.
 
@@ -71,7 +71,7 @@ Para exibir e gerenciar relatórios, siga estas etapas:
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_deliveries_overview"
->title="Visão geral do delivery LINE"
+>title="Visão geral das entregas LINE"
 >abstract="Exibir mensagens a serem entregues, mensagens entregues e erros de entrega para a entrega LINE."
 
 >[!CONTEXTUALHELP]
@@ -91,5 +91,5 @@ Para exibir e gerenciar relatórios, siga estas etapas:
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_throughput_line"
->title="Taxa de transferência de entrega LINE"
+>title="Taxa de transferência de entregas LINE"
 >abstract="O relatório **Taxa de transferência de entrega** apresenta a velocidade de entrega de suas mensagens LINE em um período especificado."

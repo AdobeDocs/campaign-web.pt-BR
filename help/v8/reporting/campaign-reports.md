@@ -20,7 +20,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '377'
-ht-degree: 9%
+ht-degree: 23%
 ---
 # Introdução a relatórios de campanha {#campaign-reports}
 
@@ -49,7 +49,7 @@ Para acessar e gerenciar os relatórios da campanha, siga estas etapas:
 
    ![Captura de tela mostrando o menu esquerdo com opções de relatório e guias para dados de canal](assets/manage_campaign_report_4.png){zoomable="yes"}
 
-1. No seu painel, clique em **[!UICONTROL Selecionar entregas]** para selecionar uma entrega específica incluída em sua campanha.
+1. No seu painel, clique em **[!UICONTROL Select deliveries]** para selecionar uma entrega específica incluída em sua campanha.
 
 1. No menu **[!UICONTROL Taxa de transferência de entrega]**, escolha um **Início** e **[!UICONTROL Término]** para se concentrar em dados específicos.
 
@@ -73,14 +73,14 @@ Para acessar e gerenciar os relatórios da campanha, siga estas etapas:
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_target"
 >title="Estatísticas iniciais do público-alvo"
->abstract="Revise a população inicial do target e os perfis excluídos antes da execução da entrega LINE."
+>abstract="Revise a população inicial de destino e os perfis excluídos antes da execução da entrega LINE."
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_exec_stats"
 >title="Estatísticas de execução"
->abstract="Revise o processamento e os resultados do delivery para mensagens LINE, incluindo mensagens e erros entregues."
+>abstract="Revise o processamento e os resultados da entrega para mensagens LINE, incluindo mensagens e erros entregues."
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_click_streams"
 >title="Fluxos de cliques gerados"
->abstract="Exibir atividade de link rastreado gerada por recipients do delivery LINE."
+>abstract="Exibir atividade de link rastreado gerada por destinatários de entregas LINE."
