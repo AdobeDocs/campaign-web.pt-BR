@@ -45,7 +45,7 @@ Todas as atividades estão detalhadas nas seções abaixo:
 
 Essas atividades são específicas para direcionamento. Eles permitem criar um ou mais públicos-alvo de direcionamento definindo um público-alvo e dividindo ou combinando esses públicos-alvo usando operações de interseção, união ou exclusão.
 
-* [Criar público-alvo](build-audience.md): defina sua população de destino. Selecione um público existente ou use o modelador de consultas para definir sua própria consulta. Você também pode configurar **Dados de enriquecimento** (disponíveis para consultas).
+* [Criar público-alvo](build-audience.md): defina sua população de destino. Select um público-alvo existente ou use o modelador de consultas para definir sua própria consulta. Você também pode configurar **Dados de enriquecimento** (disponíveis para consultas).
 * [Alterar fonte de dados](change-data-source.md): altere a fonte de dados da tabela de trabalho do seu fluxo de trabalho.
 * [Alterar dimensão](change-dimension.md): altere a targeting dimension ao criar seu fluxo de trabalho.
 * [Combinar](combine.md): executar segmentação na população de entrada. Use uma união, uma interseção ou uma exclusão.
