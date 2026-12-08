@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '2702'
+source-wordcount: '2734'
 ht-degree: 28%
 ---
 # Enriquecimento {#enrichment}
+
+>[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn3"
+>title="Enriquecimento do banco de dados externo"
+>abstract="Agora é possível enriquecer dados de um banco de dados externo na atividade Enrichment ou Build audience."
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=pt-BR" text="Consulte as notas de versão"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment"
@@ -144,7 +150,7 @@ Para criar um link, siga estas etapas:
 
 1. Defina os critérios de reconciliação para corresponder os dados do conjunto principal com o esquema vinculado. Há dois tipos de associações disponíveis:
 
-   * **Junção simples**: selecione um atributo específico para corresponder aos dados dos dois esquemas. Clique em **Adicionar junção** e selecione os atributos **Source** e **Destino** para usar como critérios de reconciliação.
+   * **Junção simples**: Select um atributo específico para corresponder aos dados dos dois esquemas. Clique em **Adicionar junção** e selecione os atributos **Source** e **Destino** para usar como critérios de reconciliação.
    * **Junção avançada**: crie uma junção usando condições avançadas. Clique em **Adicionar junção** e clique no botão **Criar condição** para abrir o modelador de consulta.
 
 Um exemplo de fluxo de trabalho usando links está disponível na seção [Exemplos](#link-example).
@@ -160,8 +166,8 @@ As atividades **Enrichment** e **Build audience** (tipo de consulta) permitem ad
 Para adicionar campos de banco de dados externos, siga estas etapas:
 
 1. Na seção **[!UICONTROL Enrichment data]** do painel de atividades, clique em **[!UICONTROL Adicionar campo de banco de dados externo]**.
-1. Selecione a conta externa FDA a ser usada e procure ou insira o nome da tabela que deseja usar.
-1. Selecione as colunas necessárias e clique em **Adicionar**.
+1. Select a conta externa FDA a ser usada e, em seguida, procure ou insira o nome da tabela que deseja usar.
+1. Select as colunas necessárias e clique em **Adicionar**.
 
    ![Captura de tela mostrando o botão do banco de dados externo](../assets/workflow-enrichment8.png)
 
@@ -297,7 +303,7 @@ Neste caso de uso mais complexo, selecionaremos um link de coleção, que é um 
 
 1. Clique no campo **Atributo**.
 1. Clique em **Exibir atributos avançados**.
-1. Selecione o campo **Preço** da tabela **Compras**.
+1. Select o campo **Preço** da tabela **Compras**.
 
 <!-- ![](../assets/workflow-enrichment3.png) -->
 
