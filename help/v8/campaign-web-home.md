@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '703'
-ht-degree: 100%
+source-wordcount: '707'
+ht-degree: 89%
 ---
 # Documentação da interface do Adobe Campaign Web {#campaign-documentation}
 
@@ -66,13 +66,13 @@ Dê uma olhada nos últimos aprimoramentos do produto e da documentação do Ado
 >[!BEGINTABS]
 
 
->[!TAB Versão de março de 2026]
+>[!TAB Versão de setembro de 2026]
 
-A versão de março já está disponível. Novos recursos e melhorias já estão disponíveis na interface do Campaign Web. Os destaques incluem:
+A versão de setembro está disponível. Novos recursos e melhorias já estão disponíveis na interface do Campaign Web. Os destaques incluem:
 
-* **Criação de esquemas (GA)** - Crie e gerencie esquemas diretamente na interface do Campaign Web.
-* **Temas do designer de email (LA)** - Aplique estilos e variáveis de tema reutilizáveis para manter o conteúdo de email consistente com sua marca.
-* **Melhorias no fluxo de trabalho** - As atividades **Entrega automatizada** e **Iniciar** agora estão disponíveis, e a atividade **Associação** agora oferece suporte à opção OR. Agora, também é possível adicionar várias ramificações aos fluxos de trabalho.
+* **Canal LINE** - Crie e envie mensagens LINE usando conteúdo de texto, imagem ou vídeo, em entregas autônomas ou em fluxos de trabalho, juntamente com seus outros canais.
+* **Tipos de aprovação adicionais** - Agora você pode exigir aprovações de orçamento e de início de entrega para entregas do Campaign, além de aprovações de conteúdo e destino.
+* **Enriquecimento do banco de dados externo** - Agora você pode enriquecer dados de um banco de dados externo na atividade **Enriquecimento** ou **Criar público-alvo**.
 
 Para obter uma visão geral completa, consulte as notas de versão.
 
@@ -152,6 +152,6 @@ As perguntas frequentes sobre a interface da web do Campaign estão listadas em 
 
 ## Recursos adicionais
 
-* [Descrição de produto do Adobe Campaign](https://helpx.adobe.com/br/legal/product-descriptions/adobe-campaign-managed-cloud-services.html){target="_blank"}
+* [Descrição de produto do Adobe Campaign](https://helpx.adobe.com/legal/product-descriptions/adobe-campaign-managed-cloud-services.html){target="_blank"}
 * [Documentação do Adobe Campaign v8](https://experienceleague.adobe.com/docs/campaign-v8.html?lang=pt-BR){target="_blank"}
 * [Pixels de rastreamento de email e orientação da CNIL](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/new/cnil-pixel-tracking){target="_blank"}

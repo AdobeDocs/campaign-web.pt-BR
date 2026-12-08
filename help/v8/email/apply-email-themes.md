@@ -30,18 +30,12 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '2077'
-ht-degree: 4%
+source-wordcount: '2032'
+ht-degree: 2%
 ---
 # Aplicar temas ao conteúdo do email {#apply-email-themes}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn2"
->title="Temas no Designer de email (LA)"
->abstract="Aplique estilos e variáveis de tema reutilizáveis para manter o conteúdo do email consistente com a marca. Esse recurso está disponível apenas para um conjunto de organizações (disponibilidade limitada)"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=pt-BR" text="Consulte as notas de versão"
 
 >[!CONTEXTUALHELP]
 >id="acw_email_apply_theme"
@@ -226,7 +220,7 @@ Para criar um fragmento compatível com temas, siga as etapas abaixo.
 
 1. No [!DNL Adobe Campaign], crie um fragmento visual e clique em **[!UICONTROL Criar]** para criar o conteúdo do fragmento. [Saiba como](../content/create-fragment.md#create-from-scratch)
 
-1. Selecione **[!UICONTROL Usar Temas]** para começar com um tema de estilo predefinido.
+1. Select **[!UICONTROL Use Temas]** para começar com um tema de estilo predefinido.
 
    ![Opções de início do Fragment Email Designer com a opção Usar temas selecionada](assets/fragment-use-themes.png){width="100%"}
 
@@ -240,13 +234,13 @@ Para criar um fragmento compatível com temas, siga as etapas abaixo.
 
    ![O conteúdo do fragmento no painel Email Designer com Temas mostra o tema padrão](assets/fragment-default-theme.png){width="100%" align="center" zoomable="yes"}
 
-1. É possível selecionar outros temas para visualizar o conteúdo do fragmento. Para fazer isso, selecione a seta ao lado do tema padrão e clique em **[!UICONTROL Selecionar temas]**.
+1. É possível selecionar outros temas para visualizar o conteúdo do fragmento. Para fazer isso, selecione a seta ao lado do tema padrão e clique em **[!UICONTROL Temas do Select]**.
 
-   ![Cabeçalho do tema com seta e controle Selecionar temas para visualização do fragmento](assets/fragment-select-themes.png){width="40%"}
+   ![Cabeçalho do tema com seta e controle de temas do Select para visualização do fragmento](assets/fragment-select-themes.png){width="40%"}
 
 1. Você pode navegar entre as guias **[!UICONTROL Temas do Adobe]** e **[!UICONTROL Meus temas]** e selecionar até cinco temas compatíveis (de ambas as guias) para o fragmento.
 
-   ![Caixa de diálogo Selecionar temas compatíveis com temas do Adobe e guias Meus temas](assets/fragment-select-compatible-themes.png){width=70%}
+   ![Caixa de diálogo de temas compatíveis do Select com temas do Adobe e guias Meus temas](assets/fragment-select-compatible-themes.png){width=70%}
 
    >[!CAUTION]
    >
@@ -254,11 +248,11 @@ Para criar um fragmento compatível com temas, siga as etapas abaixo.
 
 1. Clique em **[!UICONTROL Fechar]**.
 
-1. Selecione novamente a seta ao lado do **[!UICONTROL Tema padrão]**. Agora é possível alternar entre os diferentes temas selecionados para visualizar cada renderização de estilo.
+1. Select novamente a seta ao lado de **[!UICONTROL Tema padrão]**. Agora é possível alternar entre os diferentes temas selecionados para visualizar cada renderização de estilo.
 
    ![Tela de fragmento com vários temas selecionados para visualização no painel Temas](assets/fragment-selected-themes.png){width=90%}
 
-1. Clique em **[!UICONTROL Selecionar temas]** novamente para adicionar mais temas ou alterar sua seleção.
+1. Clique novamente em **[!UICONTROL Temas do Select]** para adicionar mais temas ou alterar sua seleção.
 
 ## Tornar um modelo compatível com temas {#theme-convertor}
 
@@ -270,7 +264,7 @@ Para criar um fragmento compatível com temas, siga as etapas abaixo.
 
 1. Abra um [modelo de conteúdo](../content/create-email-templates.md) do email e edite o conteúdo usando o Designer de Email.
 
-1. Selecione o ícone **[!UICONTROL Temas]** no painel direito e clique no botão **[!UICONTROL Gerar tema do conteúdo]**.
+1. Clique no ícone **[!UICONTROL Temas]** no painel direito e clique no botão **[!UICONTROL Gerar tema a partir do conteúdo]**.
 
    ![Painel de temas com o botão Gerar tema a partir do conteúdo realçado](assets/generate-theme.png){width=100%}
 
