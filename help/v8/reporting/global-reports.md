@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '389'
-ht-degree: 42%
+ht-degree: 43%
 ---
 # Introdução a relatórios globais {#global-report-gs}
 
@@ -42,7 +42,7 @@ A lista completa de relatórios e métricas associadas para cada canal está dis
 * [Enviar relatórios globais](global-report-push.md)
 * [Relatórios globais de correspondência direta](global-report-direct.md)
 
-## Gerencie seu painel de relatório {#manage-reports}
+## Gerencie o painel de relatórios {#manage-reports}
 
 Para acessar e gerenciar os relatórios globais, siga estas etapas:
 
