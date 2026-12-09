@@ -20,7 +20,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '377'
-ht-degree: 23%
+ht-degree: 24%
 ---
 # Introdução a relatórios de campanha {#campaign-reports}
 
@@ -33,7 +33,7 @@ A lista completa de relatórios e métricas associadas para cada canal está dis
 * [Canal de campanha por push](campaign-reports-push.md)
 * [Canal de campanha de correspondência direta](campaign-reports-direct-mail.md)
 
-## Gerencie seu painel de relatório {#manage-reports}
+## Gerencie o painel de relatórios {#manage-reports}
 
 Para acessar e gerenciar os relatórios da campanha, siga estas etapas:
 

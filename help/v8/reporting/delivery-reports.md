@@ -19,7 +19,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '380'
-ht-degree: 21%
+ht-degree: 44%
 ---
 # Introdução a relatórios de entrega {#reports}
 
@@ -37,7 +37,7 @@ A lista completa de relatórios e métricas associadas para cada canal está dis
 * [Relatórios de entrega por push](push-report.md)
 * [Relatórios de delivery de correspondência direta](direct-mail.md)
 
-## Gerencie seu painel de relatório {#manage-reports}
+## Gerencie o painel de relatórios {#manage-reports}
 
 O Adobe Campaign oferece vários tipos de relatórios, acessíveis para cada entrega. Esses relatórios medem e visualizam o impacto e o desempenho de suas mensagens em um painel integrado.
 
@@ -72,24 +72,24 @@ Para exibir e gerenciar relatórios, siga estas etapas:
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_deliveries_overview"
 >title="Visão geral das entregas LINE"
->abstract="Exibir mensagens a serem entregues, mensagens entregues e erros de entrega para a entrega LINE."
+>abstract="Visualize mensagens para entregar e entregues, bem como erros nas entregas do LINE."
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_targeted_population"
->title="População direcionada LINE"
->abstract="O gráfico e a tabela **Targeted population** exibem dados relativos ao público-alvo do LINE: mensagens a serem entregues e exclusões."
+>title="População direcionada do LINE"
+>abstract="O gráfico e a tabela **População direcionada** exibem dados relativos ao público-alvo do LINE: mensagens para entregar e exclusões."
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_overall_stats"
 >title="Estatísticas gerais do LINE"
->abstract="O relatório **Estatísticas gerais** apresenta dados para as mensagens LINE enviadas: êxito e erros."
+>abstract="O relatório **Estatísticas gerais** apresenta os dados das mensagens do LINE enviadas: sucesso e erros."
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_exclusions"
->title="Exclusões LINE"
->abstract="O gráfico e a tabela **Exclusões** exibem os motivos que impediram os perfis excluídos de receber a mensagem LINE."
+>title="Exclusões do LINE"
+>abstract="O gráfico e a tabela **Exclusões** exibem os motivos que impediram os perfis excluídos de receber a mensagem do LINE."
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_throughput_line"
 >title="Taxa de transferência de entregas LINE"
->abstract="O relatório **Taxa de transferência de entrega** apresenta a velocidade de entrega de suas mensagens LINE em um período especificado."
+>abstract="O relatório **Taxa de transferência de entrega** apresenta a velocidade de entrega das mensagens do LINE em um período especificado."
