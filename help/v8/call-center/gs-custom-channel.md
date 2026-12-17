@@ -14,7 +14,7 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '740'
 ht-degree: 3%
@@ -51,7 +51,7 @@ Os canais de API personalizados exigem configuração adicional. [Leia mais](htt
 
 Siga estas etapas para criar o delivery e configurar suas propriedades:
 
-1. Selecione o menu **[!UICONTROL Deliveries]** e clique no botão **[!UICONTROL Criar delivery]**.
+1. Clique no menu **[!UICONTROL Entregas]** e clique no botão **[!UICONTROL Criar entrega]**.
 
 1. Escolha o canal personalizado desejado, selecione o modelo associado e clique em **[!UICONTROL Criar entrega]** para confirmar.
 
@@ -67,7 +67,7 @@ Para obter mais informações sobre a criação de entregas, consulte a [documen
 
 Agora, é necessário definir o público-alvo que será direcionado.
 
-1. Na seção **[!UICONTROL Público-alvo]** do painel de entrega, clique em **[!UICONTROL Selecionar público-alvo]**.
+1. Na seção **[!UICONTROL Audience]** do painel de entrega, clique em **[!UICONTROL Select audience]**.
 
 1. Escolha um público existente ou crie o seu próprio público.
 
