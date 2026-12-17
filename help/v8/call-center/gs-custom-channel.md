@@ -14,7 +14,7 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '740'
 ht-degree: 3%
@@ -41,17 +41,17 @@ Para enviar um novo delivery personalizado independente, siga estas etapas princ
 
 Primeiro, é necessário configurar o canal personalizado. Estas são as principais etapas a serem executadas no Console do cliente. Essas etapas são comuns aos canais externos e de API personalizados:
 
-1. Configure o schema para adicionar o novo canal à lista de canais disponíveis. [Leia mais](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html?lang=pt-BR#configure-schema){target="_blank"}
-1. Crie uma nova conta externa de roteamento. [Leia mais](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html?lang=pt-BR#create-ext-account){target="_blank"}
-1. Crie um novo template do delivery associado ao novo canal. [Leia mais](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html?lang=pt-BR#create-template){target="_blank"}
+1. Configure o schema para adicionar o novo canal à lista de canais disponíveis. [Leia mais](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html#configure-schema){target="_blank"}
+1. Crie uma nova conta externa de roteamento. [Leia mais](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html#create-ext-account){target="_blank"}
+1. Crie um novo template do delivery associado ao novo canal. [Leia mais](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html#create-template){target="_blank"}
 
-Os canais de API personalizados exigem configuração adicional. [Leia mais](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html?lang=pt-BR#api-additional){target="_blank"}
+Os canais de API personalizados exigem configuração adicional. [Leia mais](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html#api-additional){target="_blank"}
 
 ## Criar a entrega{#create-delivery}
 
 Siga estas etapas para criar o delivery e configurar suas propriedades:
 
-1. Selecione o menu **[!UICONTROL Deliveries]** e clique no botão **[!UICONTROL Criar delivery]**.
+1. Clique no menu **[!UICONTROL Entregas]** e clique no botão **[!UICONTROL Criar entrega]**.
 
 1. Escolha o canal personalizado desejado, selecione o modelo associado e clique em **[!UICONTROL Criar entrega]** para confirmar.
 
@@ -67,7 +67,7 @@ Para obter mais informações sobre a criação de entregas, consulte a [documen
 
 Agora, é necessário definir o público-alvo que será direcionado.
 
-1. Na seção **[!UICONTROL Público-alvo]** do painel de entrega, clique em **[!UICONTROL Selecionar público-alvo]**.
+1. Na seção **[!UICONTROL Audience]** do painel de entrega, clique em **[!UICONTROL Select audience]**.
 
 1. Escolha um público existente ou crie o seu próprio público.
 
@@ -93,7 +93,7 @@ Agora, vamos editar o conteúdo do delivery.
 
 1. No painel de entrega, clique no botão **[!UICONTROL Editar conteúdo]**.
 
-1. Preencha os campos conforme necessário. Para saber como configurar esta tela, consulte esta [página](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html?lang=pt-BR#api-additional-screen){target="_blank"}.
+1. Preencha os campos conforme necessário. Para saber como configurar esta tela, consulte esta [página](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html#api-additional-screen){target="_blank"}.
 
    ![Captura de tela mostrando as opções de configuração de atributos para o canal de API.](assets/cc-content-attributes-api.png)
 
@@ -121,7 +121,7 @@ Quando o conteúdo do delivery estiver pronto, você poderá pré-visualizá-lo 
 
 1. Na página de conteúdo da entrega, clique no botão **[!UICONTROL Simular conteúdo]** e selecione perfis de teste.
 
-1. No lado direito, clique em **Abrir visualização**. Esse recurso precisa ser configurado usando JSSP. Consulte esta [página](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html?lang=pt-BR#api-additional-preview){target="_blank"}.
+1. No lado direito, clique em **Abrir visualização**. Esse recurso precisa ser configurado usando JSSP. Consulte esta [página](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/other-channels/custom-channel.html#api-additional-preview){target="_blank"}.
 
    ![Captura de tela mostrando a opção de simular conteúdo na página de conteúdo de entrega da API](assets/cus-simulate-api.png){zoomable="yes"}
 

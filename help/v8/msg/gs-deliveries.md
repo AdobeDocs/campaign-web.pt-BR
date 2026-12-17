@@ -32,7 +32,7 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '486'
 ht-degree: 36%
@@ -99,7 +99,7 @@ Todas as entregas estão disponíveis nessas listas, mas as entregas criadas em 
 
 Para excluir uma entrega de um fluxo de trabalho, siga estas etapas:
 
-1. Selecione a atividade de delivery.
+1. Select a atividade de delivery.
 1. Clique no ícone **[!UICONTROL Excluir]** no painel direito.
 1. Confirmar exclusão. Se o delivery tiver nós filhos, escolha excluí-los também ou mantê-los.
 
