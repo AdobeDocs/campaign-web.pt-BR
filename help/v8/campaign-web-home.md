@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f151003c2cda09a454a8280720c92dd0e84fb1d1
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 89%
+source-wordcount: '752'
+ht-degree: 84%
 ---
 # Documentação da interface do Adobe Campaign Web {#campaign-documentation}
 
@@ -77,6 +77,13 @@ A versão de setembro está disponível. Novos recursos e melhorias já estão d
 Para obter uma visão geral completa, consulte as notas de versão.
 
 [![Botão Saiba mais](assets/do-not-localize/learn-more-button.svg)](../v8/rn/release-notes.md)
+
+
+>[!TAB Colaborador na Web do Campaign]
+
+Agora você pode usar o **Adobe Co-worker** com o Campaign Web. Peça na linguagem do dia a dia para encontrar campanhas, workflows e deliveries, criar e monitorar workflows, criar e atualizar deliveries e explorar seu modelo de dados, com sua aprovação antes de qualquer alteração.
+
+[![Botão Saiba mais](assets/do-not-localize/learn-more-button.svg)](get-started/coworker.md)
 
 
 >[!TAB Gerar conteúdo]
@@ -152,6 +159,6 @@ As perguntas frequentes sobre a interface da web do Campaign estão listadas em 
 
 ## Recursos adicionais
 
-* [Descrição de produto do Adobe Campaign](https://helpx.adobe.com/br/legal/product-descriptions/adobe-campaign-managed-cloud-services.html){target="_blank"}
+* [Descrição de produto do Adobe Campaign](https://helpx.adobe.com/legal/product-descriptions/adobe-campaign-managed-cloud-services.html){target="_blank"}
 * [Documentação do Adobe Campaign v8](https://experienceleague.adobe.com/docs/campaign-v8.html?lang=pt-BR){target="_blank"}
 * [Pixels de rastreamento de email e orientação da CNIL](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/new/cnil-pixel-tracking){target="_blank"}
