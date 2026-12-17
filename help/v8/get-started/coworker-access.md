@@ -88,4 +88,4 @@ Os prompts sugeridos dependem da página em que você está. Consulte [Prompts s
 | **Navegação** | Controles do painel para iniciar um novo bate-papo, expanda o painel e feche-o | Painel de navegação com **[!UICONTROL Novo chat]**, **[!UICONTROL Página Inicial]**, **[!UICONTROL Bate-papos]**, **[!UICONTROL Artefatos]** e **[!UICONTROL Personalizações]** e suas conversas recentes |
 | **Habilidades de campanha** | Mesmas habilidades | Mesmas habilidades |
 
-Para obter mais informações sobre as opções de acesso e sua disponibilidade, consulte [Introdução ao Chat do Colaborador](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
+Para obter mais informações sobre as opções de acesso e sua disponibilidade, consulte [Introdução ao Chat do Colaborador](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/ui-guide){target="_blank"}.

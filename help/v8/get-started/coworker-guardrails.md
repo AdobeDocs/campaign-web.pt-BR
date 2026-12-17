@@ -91,4 +91,4 @@ O colega de trabalho é poderoso, e você fica no controle.
 
 * **Onde posso encontrar a lista completa de habilidades e ferramentas do Campaign?**
 
-  Consulte [Casos de uso do Chat de colaborador: Campanha](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
+  Consulte [Casos de uso do Chat de colaborador: Campanha](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
