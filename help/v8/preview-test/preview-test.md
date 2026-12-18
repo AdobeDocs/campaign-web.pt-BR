@@ -25,7 +25,7 @@ ht-degree: 21%
 >id="acw_deliveries_simulate"
 >title="Visualizar e testar o conteúdo"
 >abstract="Após definir o conteúdo, é possível usar perfis e perfis de teste para visualizá-lo e testá-lo."
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/preview-test/preview-test.html" text="Enviar provas"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/preview-test/preview-test.html?lang=pt-BR" text="Enviar provas"
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?lang=pt-BR#test-landing-page" text="Páginas de destino de teste"
 
 >[!BEGINSHADEBOX]
