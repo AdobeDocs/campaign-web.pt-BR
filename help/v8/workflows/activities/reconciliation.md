@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '850'
-ht-degree: 42%
+source-wordcount: '887'
+ht-degree: 40%
 ---
 # Reconciliação {#reconciliation}
 
@@ -37,6 +37,12 @@ ht-degree: 42%
 >id="acw_orchestration_reconciliation_complement"
 >title="Complemento de geração de reconciliação"
 >abstract="Complemento de geração de reconciliação"
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como aplicar práticas recomendadas de reconciliação para vincular dados não identificados a recursos existentes, configurar a atividade e seguir um exemplo de arquivo importado, ao verificar a compatibilidade do console do cliente antes de depender de fluxos de trabalho existentes.
+
+>[!ENDSHADEBOX]
 
 A atividade **Reconciliation** é uma atividade **Targeting** que define o vínculo entre os dados no banco de dados do Adobe Campaign e os dados em uma tabela de trabalho, como dados carregados de um arquivo externo.
 
@@ -84,7 +90,7 @@ Siga estas etapas para configurar a atividade **Reconciliação**:
 
 1. Selecione a nova dimensão de direcionamento. Uma dimensão define a população direcionada: destinatários, assinantes de aplicativos, operadores, assinantes, etc. [Saiba mais sobre dimensões de direcionamento](../../audience/about-recipients.md#targeting-dimensions).
 
-1. Selecione os campos a serem usados para a reconciliação. É possível usar um ou mais critérios de reconciliação.
+1. Select os campos a serem usados para a reconciliação. É possível usar um ou mais critérios de reconciliação.
 
    1. Para usar atributos para reconciliar dados, selecione a opção **Atributos simples**. O campo **Source** lista os campos disponíveis na transição de entrada, que devem ser reconciliados. O campo **Destination** corresponde aos campos da targeting dimension selecionada. Os dados são reconciliados quando a origem e o destino são iguais. Por exemplo, selecione os campos **Email** para desduplicar perfis com base em seus endereços de email.
 
