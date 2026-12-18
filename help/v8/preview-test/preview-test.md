@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '229'
-ht-degree: 24%
+source-wordcount: '264'
+ht-degree: 21%
 ---
 # Sobre visualização e teste {#about-preview-test}
 
@@ -25,8 +25,14 @@ ht-degree: 24%
 >id="acw_deliveries_simulate"
 >title="Visualizar e testar o conteúdo"
 >abstract="Após definir o conteúdo, é possível usar perfis e perfis de teste para visualizá-lo e testá-lo."
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/preview-test/preview-test.html?lang=pt-BR" text="Enviar provas"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/preview-test/preview-test.html" text="Enviar provas"
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?lang=pt-BR#test-landing-page" text="Páginas de destino de teste"
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como visualizar o conteúdo da mensagem e a personalização no [!DNL Adobe Campaign Web user interface], enviar provas para destinatários selecionados e verificar a renderização de email em clientes populares, para que você possa garantir a precisão e eliminar erros antes de enviar.
+
+>[!ENDSHADEBOX]
 
 Depois que o conteúdo do delivery for definido, você poderá usar perfis e perfis de teste para pré-visualizá-lo e testá-lo antes de enviar a mensagem. Essa etapa garante a precisão e elimina erros nas configurações de conteúdo e personalização.
 

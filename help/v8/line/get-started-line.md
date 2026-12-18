@@ -1,6 +1,6 @@
 ---
 audience: end-user
-title: Introdução a mensagens LINE
+title: Introdução às mensagens do LINE
 description: Saiba como criar e enviar mensagens LINE com a interface do usuário da Web do Adobe Campaign
 feature: Line App
 topic: Content Management
@@ -28,14 +28,14 @@ level_v2:
 source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '213'
-ht-degree: 17%
+ht-degree: 35%
 ---
-# Introdução a mensagens LINE {#get-started-line}
+# Introdução às mensagens do LINE {#get-started-line}
 
 >[!CONTEXTUALHELP]
 >id="acw_homepage_welcome_rn1"
 >title="Canal LINE"
->abstract="O Adobe Campaign agora é compatível com o canal LINE. Crie e envie mensagens LINE usando conteúdo de texto, imagem ou vídeo, em deliveries independentes ou em workflows, junto com seus outros canais."
+>abstract="O Adobe Campaign agora oferece suporte ao canal do LINE. Crie e envie mensagens do LINE usando texto, imagem ou conteúdo de vídeo, em entregas independentes ou em fluxos de trabalho, junto aos outros canais."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=pt-BR" text="Consulte as notas de versão"
 
 O LINE é um aplicativo para mensagens instantâneas, chamadas de voz e vídeo gratuitas, disponível em todos os dispositivos móveis e para PC. Você pode usar o Adobe Campaign para enviar mensagens LINE. Use o LINE em deliveries independentes ou em workflows, junto com seus outros canais.

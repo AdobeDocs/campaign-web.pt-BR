@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '380'
-ht-degree: 44%
+source-wordcount: '416'
+ht-degree: 40%
 ---
 # Introdução a relatórios de entrega {#reports}
 
@@ -27,6 +27,12 @@ ht-degree: 44%
 >id="acw_campaign_reporting_deliveries_selection"
 >title="Relatórios agregados para entregas"
 >abstract="Selecione pelo menos duas entregas para exibir um relatório de dados agregado."
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como acessar relatórios de um painel de entrega e escolher qual relatório exibir, e então restrinja os resultados de entregas recorrentes selecionando entregas específicas ou uma data de contato para se concentrar no que é importante.
+
+>[!ENDSHADEBOX]
 
 Os **relatórios de entrega** fornecem insights e dados detalhados focados exclusivamente nas suas **entregas** em cada canal. Esses relatórios oferecem informações detalhadas sobre o desempenho, a eficácia e os resultados de seus deliveries individuais, fornecendo uma visão geral abrangente.
 
@@ -91,5 +97,5 @@ Para exibir e gerenciar relatórios, siga estas etapas:
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_throughput_line"
->title="Taxa de transferência de entregas LINE"
+>title="Taxa de transferência de entregas pelo LINE"
 >abstract="O relatório **Taxa de transferência de entrega** apresenta a velocidade de entrega das mensagens do LINE em um período especificado."
