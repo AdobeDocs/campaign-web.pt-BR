@@ -9,12 +9,12 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '194'
-ht-degree: 54%
+source-wordcount: '233'
+ht-degree: 45%
 ---
-# Fim {#end}
+# Término {#end}
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_end"
@@ -30,6 +30,12 @@ ht-degree: 54%
 >id="acw_orchestration_signal"
 >title="Sinal externo"
 >abstract="Espaço reservado da seção de sinais externos nos parâmetros da atividade final. Disponível somente para campanhas orquestradas. NÃO EXCLUIR"
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como marcar o fim de um fluxo de trabalho com a atividade opcional Fim e usar Conjuntos para ingressar para conectar atividades anteriores selecionadas como transições de entrada, para que sua tela mostre claramente onde o processo termina.
+
+>[!ENDSHADEBOX]
 
 A atividade **End** é uma atividade **Flow control**. Ela permite marcar graficamente o final de um workflow. Essa atividade é opcional.
 

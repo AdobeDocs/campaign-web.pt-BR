@@ -17,23 +17,29 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2734'
+source-wordcount: '2770'
 ht-degree: 28%
 ---
 # Enriquecimento {#enrichment}
 
 >[!CONTEXTUALHELP]
 >id="acw_homepage_welcome_rn3"
->title="Enriquecimento do banco de dados externo"
->abstract="Agora é possível enriquecer dados de um banco de dados externo na atividade Enrichment ou Build audience."
+>title="Enriquecimento de banco de dados externo"
+>abstract="Agora é possível enriquecer dados de um banco de dados externo na atividade Enriquecimento ou Criar público-alvo."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=pt-BR" text="Consulte as notas de versão"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment"
 >title="Atividade de enriquecimento"
 >abstract="A atividade **Enriquecimento** permite aprimorar os dados direcionados com informações adicionais do banco de dados. Normalmente, ela é usada em um fluxo de trabalho após atividades de segmentação."
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como adicionar uma atividade Enrichment, criar vínculos entre tabelas de trabalho e registros do banco de dados e incorporar campos de banco de dados externos, para aprimorar as populações direcionadas com informações adicionais para segmentação e personalização.
+
+>[!ENDSHADEBOX]
 
 A atividade **Enriquecimento** é uma atividade de **Direcionamento**. Ele aprimora os dados direcionados com informações adicionais do banco de dados. Normalmente, ela é usada em um fluxo de trabalho após atividades de segmentação.
 
